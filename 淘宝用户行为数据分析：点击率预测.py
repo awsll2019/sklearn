@@ -26,7 +26,6 @@ print("=" * 60)
 def load_data(filepath, sample_frac=0.1):
     """
     加载淘宝用户行为数据
-    由于原始数据约1亿条，这里采样10%进行分析
     """
     print(f"正在从 {filepath} 加载数据...")
 
@@ -67,12 +66,12 @@ def load_data(filepath, sample_frac=0.1):
         print(f"错误: 文件 {filepath} 未找到!")
         print("请检查文件路径，或手动下载数据集:")
         print("下载地址: https://tianchi.aliyun.com/dataset/649")
-        print("将文件保存为: E:\\wenjian\\机器学习\\UserBehavior.csv")
+        print("将文件保存为: E:\\wenjian\\202330906132 扎巴单争/data/UserBehavior_small.csv\\")
         return None
 
 
 # 加载数据（请确保文件路径正确）
-file_path = "202330906132 扎巴单争/data/UserBehavior.csv"
+file_path = "202330906132 扎巴单争/data/UserBehavior_small.csv"
 df = load_data(file_path, sample_frac=0.05)  # 使用5%的样本加速处理
 
 if df is None:
